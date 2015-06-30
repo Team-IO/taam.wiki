@@ -1,0 +1,2 @@
+The adjustable wrench is the essentiak tool of an engineer. It allows rotating many machines with a right click, can fix jammed machines with a left click and disassembles appliances or machines with shift+right click.
+If possible, items dropped by disassembling with the wrench will be transferred directly into a player‘s inventory.
