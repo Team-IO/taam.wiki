@@ -22,6 +22,8 @@ When items reach the end of a conveyor and there is no further machine or convey
 
 On conveyors, most slots are available to other machines/pipes/hoppers/etc respective to their side. The middle slot is available on the top and bottom sides, the edges on their respective side, corners are not available.
 
+Stacks can be taken from the conveyors by right-clicking with an empty hand, and put onto the conveyor with an item in hand. This will choose the nearest slot.
+
 ## Chute meachanics
 Some conveyor aware machines use chute-like mechanics. This includes e.g. the conveyor hopper or the crusher. These machines will drop their products or content downwards. If there is an inventory there, they will use that. This includes conveyors, by design this will target the center slot as the items arrive from the top. If there is air or a liquid, the items will drop into the world. On some machines this behaviour can be toggled in their inventory screen.
 
