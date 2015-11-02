@@ -20,7 +20,6 @@
 
 **Items**  
 > [[Adjustable Wrench]]  
-[[Ingots]]  
 [[Materials]]  
-[[Ores]]  
+[[Ores & Ingots]]  
 [[Parts]]  
