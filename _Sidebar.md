@@ -5,7 +5,10 @@
 [[Motion Sensor]]  
 [[Conveyors]]  
 **Conveyor Machines**  
-> [[Conveyor Hopper]]  
+> [[Conveyor Bag]]  
+[[Conveyor Chute]]  
+[[Conveyor Hopper]]  
+[[Conveyor Trashcan]]  
 [[Crusher]]  
 [[Grinder]]  
 [[Shredder]]
