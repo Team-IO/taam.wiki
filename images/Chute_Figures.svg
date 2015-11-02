@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   version="1.1"
+   id="svg2"
+   viewBox="0 0 522.67132 829.93485"
+   height="234.22606mm"
+   width="147.50946mm">
+  <defs
+     id="defs4">
+    <marker
+       style="overflow:visible"
+       id="DiamondSstart"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,-7.0710768 -7.0710894,0 0,7.0710589 7.0710462,0 0,-7.0710768 Z"
+         id="path5922" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9766"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#27b315;fill-opacity:1;fill-rule:evenodd;stroke:#27b315;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path9768" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow2Sstart"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(0.3,0,0,0.3,-0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5858" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker9592"
+       style="overflow:visible">
+      <path
+         id="path9594"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9510"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path9512" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow2Send"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5861" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow2Send-5"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#27b315;fill-opacity:1;fill-rule:evenodd;stroke:#27b315;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5861-4" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9766-5"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#27b315;fill-opacity:1;fill-rule:evenodd;stroke:#27b315;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path9768-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow2Send-5-16"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#27b315;fill-opacity:1;fill-rule:evenodd;stroke:#27b315;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5861-4-3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker9510-0"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path9512-8" />
+    </marker>
+    <marker
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker9592-9"
+       style="overflow:visible">
+      <path
+         id="path9594-78"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-0.3,0,0,-0.3,0.69,0)" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow2Sstart-06"
+       refX="0"
+       refY="0"
+       orient="auto">
+      <path
+         transform="matrix(0.3,0,0,0.3,-0.69,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:#153ab3;fill-opacity:1;fill-rule:evenodd;stroke:#153ab3;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         id="path5858-94" />
+    </marker>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(-18.501047,-2.6583766)"
+     id="layer1">
+    <image
+       xlink:href="Chute_Figure.png"
+       y="100"
+       x="100"
+       id="image4214"
+       preserveAspectRatio="none"
+       height="160"
+       width="160" />
+    <rect
+       y="260"
+       x="100"
+       height="160"
+       width="160"
+       id="rect4217"
+       style="fill:#cbc515;fill-opacity:0.23420647;fill-rule:nonzero;stroke:#000000;stroke-width:4.19999981;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:4.19999981, 8.39999961999999911;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       id="text5818"
+       y="343"
+       x="131"
+       style="font-style:normal;font-weight:normal;font-size:20px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="343"
+         x="131"
+         id="tspan5820">Inventory</tspan></text>
+    <path
+       id="path5822"
+       d="m 147,54.24593 0,243.11627"
+       style="fill:none;fill-rule:evenodd;stroke:#153ab3;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9510);marker-end:url(#Arrow2Send)" />
+    <path
+       id="path5822-5"
+       d="m 70.0886,155.57853 215.08683,0"
+       style="fill:none;fill-rule:evenodd;stroke:#153ab3;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9592);marker-end:url(#Arrow2Sstart)" />
+    <path
+       id="path5822-7"
+       d="M 191,54.245935 191,297.3622"
+       style="fill:none;fill-rule:evenodd;stroke:#27b315;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9766);marker-end:url(#Arrow2Send-5)" />
+    <text
+       id="text5818-3"
+       y="793"
+       x="125.84552"
+       style="font-style:normal;font-weight:normal;font-size:20px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="793"
+         x="125.84552"
+         id="tspan5820-1">Air / Liquid</tspan></text>
+    <image
+       xlink:href="Chute_Figure.png"
+       width="160"
+       height="160"
+       preserveAspectRatio="none"
+       id="image4214-3"
+       x="100"
+       y="550" />
+    <path
+       id="path5822-70"
+       d="m 147,502.26358 0,198.23405"
+       style="fill:none;fill-rule:evenodd;stroke:#153ab3;stroke-width:7.22390652;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9510-0);marker-end:url(#DiamondSstart)" />
+    <path
+       id="path5822-5-2"
+       d="m 70.0886,606.57849 215.08683,0"
+       style="fill:none;fill-rule:evenodd;stroke:#153ab3;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9592-9);marker-end:url(#Arrow2Sstart-06)" />
+    <path
+       id="path5822-7-8"
+       d="m 191,505.24589 0,243.11627"
+       style="fill:none;fill-rule:evenodd;stroke:#27b315;stroke-width:8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker9766-5);marker-end:url(#Arrow2Send-5-16)" />
+    <text
+       id="text16672"
+       y="724.61218"
+       x="133"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="fill:#ec0000;fill-opacity:1"
+         y="724.61218"
+         x="133"
+         id="tspan16674">X</tspan></text>
+    <path
+       id="path5822-5-21"
+       d="m 355.83884,104.51858 149.90043,0"
+       style="fill:none;fill-rule:evenodd;stroke:#153ab3;stroke-width:6.67858601;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       id="path5822-5-21-9"
+       d="m 355.83884,139.34241 149.90043,0"
+       style="fill:none;fill-rule:evenodd;stroke:#28b315;stroke-width:6.67858601;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <text
+       id="text17983"
+       y="84.606857"
+       x="390.83691"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="84.606857"
+         x="390.83691"
+         id="tspan17985">Fluids</tspan></text>
+    <text
+       id="text17987"
+       y="188.46317"
+       x="395.75879"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         y="188.46317"
+         x="395.75879"
+         id="tspan17989">Items</tspan></text>
+  </g>
+</svg>
