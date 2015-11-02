@@ -7,7 +7,7 @@ Development of taam will happen in three phases, each phase containing a new „
 Besides the commons, which will evolve as needed, there are three distinct themes planned. Each with a different kind of production or automation in mind, autonomous from the other themes while maintaining compatibility.
 
 ## The Commons:
-As a foundation for thebother themes, the commons provides the required ores, materials, tools and other items that are used across all themes. Also, there are some smaller gadgets and decoration blocks that would not fit any specific theme or are supporting the overall impression of the mod.
+As a foundation for the other themes, the commons provides the required ores, materials, tools and other items that are used across all themes. Also, there are some smaller gadgets and decoration blocks that would not fit any specific theme or are supporting the overall impression of the mod.
 
 ## Production Line (Phase 1):
 Conveyors. Anything that is required to build a factory-style conveyor system, all set with automation and production.
