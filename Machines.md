@@ -29,7 +29,7 @@ Anything a factory needs.
 <a name="storage"></a>
 ![Machines: Storage](images/banner_machines_storage.png)
 
-Find a place for yor items.
+Find a place for your items.
 
 |         [[Conveyor Item Bag]]                                       |
 | ------------------------------------------------------------------- |
