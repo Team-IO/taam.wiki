@@ -4,14 +4,16 @@
 [[Chute]]  
 [[Motion Sensor]]  
 [[Conveyors]]  
-**Conveyor Machines**  
-> [[Conveyor Bag]]  
-[[Conveyor Chute]]  
-[[Conveyor Hopper]]  
-[[Conveyor Trashcan]]  
-[[Crusher]]  
+**[[Conveyor Machines]]**  
+> [[Conveyor Chute]]  
+[[Conveyor Hopper]]
+
+> [[Crusher]]  
 [[Grinder]]  
 [[Shredder]]
+
+> [[Conveyor Bag]]  
+[[Conveyor Trashcan]]
 
 **Conveyor Appliances**  
 > [[Aligner]]  
