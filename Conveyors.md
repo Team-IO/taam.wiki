@@ -9,7 +9,7 @@ Wooden conveyors are compatible to conveyor-aware machines, but not to appliance
 
 DEVELOPER NOTE: Humidity & Jamming up are not yet implemented. Status here: [#130](https://github.com/Team-IO/taam/issues/130)
 
-# Wooden Conveyor ![Conveyor](images/productionline_conveyor2.png) 
+# Conveyor ![Conveyor](images/productionline_conveyor2.png) 
 A fair bit more advanced technology is available with the most recent edition of Taam Industries Multi-Purpose Transport Belts ®, based on waterproof metal and strong electrical motors.
 Through much faster travel speed, reliable transport and a lot of automation appliances they enable possibilities of an intgrated production line beyond anything ever seen.
 
