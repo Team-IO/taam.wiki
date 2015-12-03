@@ -1,3 +1,4 @@
+
 ![Machines: Vertical Transport](images/banner_machines_verticaltransport.png)
 
 Effortless vertical transportation. Precision item dropping.  
@@ -11,7 +12,7 @@ Near-Instant item chutes. Choose your tools!
 | -------------------------------------------------- |
 | ![Chute](images/machines_chute.png)                |
 
-![Machines: Vertical Transport](images/banner_machines_processing.png)
+![Machines: Processing](images/banner_machines_processing.png)
 
 Ore Processing. Waste disposal. Resource production.  
 Anything a factory needs.
@@ -24,7 +25,8 @@ Anything a factory needs.
 | -------------------------------------------------------------------- |
 | ![Conveyor Trash Can](images/productionline_attachable_trashcan.png) |
 
-![Machines: Vertical Transport](images/banner_machines_storage.png)
+<a name="storage"></a>
+![Machines: Storage](images/banner_machines_storage.png)
 
 Find a place for yor items.
 
