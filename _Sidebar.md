@@ -5,7 +5,7 @@
 [[Motion Sensor]]  
 [[Conveyors]]  
 **[[Conveyor Machines]]**  
-> [[Conveyor Chute]]  
+> Conveyor [[Chute]]  
 [[Conveyor Hopper]]
 
 > [[Crusher]]  
