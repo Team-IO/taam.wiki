@@ -1,4 +1,4 @@
-## Chute ![](images/Chute.png) 
+## Chute ![Chute](images/Chute.png) 
 
 Have you ever wanted to throw stuff down somewhere without it spilling all over the place? Here is your solution: Chutes! Throw anything into a chute and it will safely exit below. Also works with hoppers, pipes and the likes - and even with fluids!
 

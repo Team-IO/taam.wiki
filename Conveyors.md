@@ -1,18 +1,25 @@
-There are / will be two tiers of conveyors. Wooden tier and metal tier. Conveyors can be used to transport items around, whilst allowing achine interaction with them.
+![Conveyors](images/banner_conveyors.png) 
 
-Implementation progress: 90%
+Presenting, Taam Industries Multi-Purpose Transport Belts ® - also known as conveyors! The heartbeat of your factory. Transport items in multiple lanes, process them on the fly and stash 'em away.
 
-# Wooden Tier
+# Wooden Conveyor ![Wooden Conveyor](images/productionline_conveyor1.png) 
 The wooden conveyors are for basic item transfer, rather slow and susceptible to water and humidity in general. They will jam up once in a while when they get wet or due to higher humidity during rainfall. A "light" hit with a wrench should clear that problem in most cases.
 
-Wooden-tier conveyors are compatible to conveyor-aware machines, but not to appliances.
+Wooden conveyors are compatible to conveyor-aware machines, but not to appliances.
 
-# Metal Tier
-A fair bit more advanced technology is available with the most recent edition of Taam Industries Conveyors ®, based on waterproof metal and strong electrical motors.
+DEVELOPER NOTE: Humidity & Jamming up are not yet implemented. Status here: [#130](https://github.com/Team-IO/taam/issues/130)
+
+# Wooden Conveyor ![Conveyor](images/productionline_conveyor2.png) 
+A fair bit more advanced technology is available with the most recent edition of Taam Industries Multi-Purpose Transport Belts ®, based on waterproof metal and strong electrical motors.
 Through much faster travel speed, reliable transport and a lot of automation appliances they enable possibilities of an intgrated production line beyond anything ever seen.
 
-Metal-tier conveyors are compatible to conveyor-aware machines and conveyor appliances.
+Metal conveyors are compatible to conveyor-aware machines and conveyor appliances.
 
+# High Throughput Conveyor ![Conveyor](images/productionline_conveyor3.png) 
+Not fast enough? Meh. Greedy guts. Aaaaahm, sorry for the interruption.  
+Even faster travel comes at a cost. More pricey for sure, high throughput conveyors only use their center lane for forwards transport and cannot be used with appliances.
+
+High throughput conveyors compatible to conveyor-aware machines, but not to appliances.
 
 # Usage
 
