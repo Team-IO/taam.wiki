@@ -5,9 +5,9 @@
 [[Conveyors]]  
 **[[Machines]]**  
 > Conveyor [[Chute]]  
-[[Conveyor Hopper]]
-High Speed [[Conveyor Hopper]]
-[[Chute]] 
+[[Conveyor Hopper]]  
+High Speed [[Conveyor Hopper]]  
+[[Chute]]
 
 > [[Crusher]]  
 [[Grinder]]  
