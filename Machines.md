@@ -1,4 +1,4 @@
-
+<a name="verticaltransport"></a>
 ![Machines: Vertical Transport](images/banner_machines_verticaltransport.png)
 
 Effortless vertical transportation. Precision item dropping.  
@@ -12,6 +12,7 @@ Near-Instant item chutes. Choose your tools!
 | -------------------------------------------------- |
 | ![Chute](images/machines_chute.png)                |
 
+<a name="processing"></a>
 ![Machines: Processing](images/banner_machines_processing.png)
 
 Ore Processing. Waste disposal. Resource production.  
