@@ -1,12 +1,13 @@
 [[Home]]  
 [[Ideas]]  
 
-[[Chute]]  
 [[Motion Sensor]]  
 [[Conveyors]]  
-**[[Conveyor Machines]]**  
+**[[Machines]]**  
 > Conveyor [[Chute]]  
 [[Conveyor Hopper]]
+High Speed [[Conveyor Hopper]]
+[[Chute]] 
 
 > [[Crusher]]  
 [[Grinder]]  
