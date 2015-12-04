@@ -8,7 +8,7 @@ Near-Instant item chutes. Choose your tools!
 | -------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------ |
 | ![Conveyor Chute](images/productionline_chute.png) | ![Conveyor Chute](images/productionline_hopper.png) | ![Conveyor Chute](images/productionline_hopper_hs.png) |
 
-|         Conveyor [[Chute]]          |         [[Conveyor Sieve]]                        |
+|         [[Chute]]                   |         [[Conveyor Sieve]]                        |
 | ----------------------------------- | ------------------------------------------------- |
 | ![Chute](images/machines_chute.png) |![Conveyor Sieve](images/productionline_sieve.png) |
 
