@@ -7,7 +7,8 @@
 > Conveyor [[Chute]]  
 [[Conveyor Hopper]]  
 High Speed [[Conveyor Hopper]]  
-[[Chute]]
+[[Chute]]  
+[[Conveyor Sieve]]
 
 > [[Crusher]]  
 [[Grinder]]  
