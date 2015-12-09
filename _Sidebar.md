@@ -1,12 +1,12 @@
 [[Home]]  
 [[Ideas]]  
 
-[[Motion Sensor]]  
-[[Conveyors]]  
 **[[Machines]]**  
-> Conveyor [[Chute]]  
+> [[Conveyors]]  
+
+> [[Conveyor Chute|Chute]]  
 [[Conveyor Hopper]]  
-High Speed [[Conveyor Hopper]]  
+[[High Speed Conveyor Hopper|Conveyor Hopper]]  
 [[Chute]]  
 [[Conveyor Sieve]]
 
@@ -16,6 +16,8 @@ High Speed [[Conveyor Hopper]]
 
 > [[Conveyor Bag]]  
 [[Conveyor Trashcan]]
+
+> [[Motion Sensor]]  
 
 **Conveyor Appliances**  
 > [[Aligner]]  
