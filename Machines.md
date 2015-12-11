@@ -1,3 +1,10 @@
+<a name="conveyors"></a>
+![Machines: Conveyors](images/banner_conveyors.png)
+
+|         [[Wooden Conveyor|Conveyors]]                   |         [[Conveyor|Conveyors]]                  |         [[High Throughout Conveyor|Conveyors]]
+| ------------------------------------------------------- | ----------------------------------------------- |
+| ![Wooden Conveyor](images/productionline_conveyor1.png) |![Conveyor](images/productionline_conveyor2.png) |![High Throughput Conveyor](images/productionline_conveyor3.png) |
+
 <a name="verticaltransport"></a>
 ![Machines: Vertical Transport](images/banner_machines_verticaltransport.png)
 
@@ -26,6 +33,10 @@ Anything a factory needs.
 | -------------------------------------------------------------------- |
 | ![Conveyor Trash Can](images/productionline_attachable_trashcan.png) |
 
+|         [[Sprayer Appliance|Sprayer]]    |
+| ---------------------------------------- |
+| ![Sprayer](images/appliance_sprayer.png) |
+
 <a name="storage"></a>
 ![Machines: Storage](images/banner_machines_storage.png)
 
@@ -34,3 +45,10 @@ Find a place for your items.
 |         [[Conveyor Item Bag]]                                       |
 | ------------------------------------------------------------------- |
 | ![Conveyor Trash Can](images/productionline_attachable_itembag.png) |
+
+<a name="redstone"></a>
+![Machines: Redstone](images/banner_machines_redstone.png)
+
+|         [[Motion Sensor]]                  |
+| ------------------------------------------ |
+| ![Motion Sensor](images/motion_sensor.png) |
