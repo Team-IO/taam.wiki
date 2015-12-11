@@ -19,12 +19,12 @@
 
 > [[Motion Sensor]]  
 
-**Conveyor Appliances**  
+**[[Conveyor Appliances]]**  
 > [[Aligner]]  
 [[Scrambler]]  
 [[Sprayer]]
 
-**Items**  
+**[[Items]]**  
 > [[Adjustable Wrench]]  
 [[Materials]]  
 [[Ores & Ingots]]  
