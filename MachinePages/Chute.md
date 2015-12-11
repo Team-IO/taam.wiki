@@ -1,4 +1,4 @@
-## ![Chute](images/Chute.png) ![Chute](images/machines_chute.png) ![Conveyor Chute](images/productionline_chute.png) (Conveyor) Chute
+## ![Chute](images/machines_chute.png) ![Conveyor Chute](images/productionline_chute.png) (Conveyor) Chute
 
 Have you ever wanted to throw stuff down somewhere without it spilling all over the place? Here is your solution: Chutes! Throw anything into a chute and it will safely exit below. Also works with hoppers, pipes and the likes - and even with fluids!
 
