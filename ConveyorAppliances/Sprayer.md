@@ -1,6 +1,6 @@
 The sprayer allows items to be sprayed with fluids. It can hold up to four different fluids, but one always has to be water. The water is required to clean the nozzles between switching of fluids.
 
-**Dev Note:** The prayer currently can only be fed with dyes by right-clicking it with them, and it only colors wool at the moment. An improvement is planned for the next release, see issue #156.
+**Dev Note:** The sprayer currently can only be fed with dyes by right-clicking it with them, and it only colors wool at the moment. An improvement is planned for the next release, see issue #156.
 
 Following is a description of how it will function:
 
