@@ -13,7 +13,7 @@
 > [[Conveyor Crusher]]  
 [[Conveyor Grinder]]  
 [[Conveyor Shredder]]  
-[[Conveyor Trashcan]]
+[[Conveyor Trash Can]]
 
 > [[Conveyor Item Bag]]  
 
