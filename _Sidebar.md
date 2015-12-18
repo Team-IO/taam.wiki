@@ -10,12 +10,12 @@
 [[Chute]]  
 [[Conveyor Sieve]]
 
-> [[Crusher]]  
-[[Grinder]]  
-[[Shredder]]
-
-> [[Conveyor Bag]]  
+> [[Conveyor Crusher]]  
+[[Conveyor Grinder]]  
+[[Conveyor Shredder]]  
 [[Conveyor Trashcan]]
+
+> [[Conveyor Item Bag]]  
 
 > [[Motion Sensor]]  
 
