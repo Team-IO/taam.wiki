@@ -1,8 +1,8 @@
 <a name="conveyors"></a>
 ![Machines: Conveyors](images/banner_conveyors.png)
 
-|         [[Wooden Conveyor|Conveyors]]                   |         [[Conveyor|Conveyors]]                  |         [[High Throughout Conveyor|Conveyors]]
-| ------------------------------------------------------- | ----------------------------------------------- |
+|         [[Wooden Conveyor|Conveyors]]                   |         [[Conveyor|Conveyors]]                  |         [[High Throughout Conveyor|Conveyors]]                  |
+| ------------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------- |
 | ![Wooden Conveyor](images/productionline_conveyor1.png) |![Conveyor](images/productionline_conveyor2.png) |![High Throughput Conveyor](images/productionline_conveyor3.png) |
 
 <a name="verticaltransport"></a>
