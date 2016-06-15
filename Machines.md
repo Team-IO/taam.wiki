@@ -46,6 +46,20 @@ Find a place for your items.
 | ------------------------------------------------------------------- |
 | ![Conveyor Trash Can](images/productionline_attachable_itembag.png) |
 
+<a name="processing_fluid"></a>
+![Machines: Fluid Processing](images/banner_machines_processing_fluid.png)
+
+|         [[Mixer]]                |         [[Fluid Drier]]               |
+| -------------------------------- | ------------------------------------- |
+| ![Mixer](images/fluid_mixer.png) | ![Mixer](images/fluid_fluiddrier.png) |
+
+<a name="transport_fluid"></a>
+![Machines: Fluid Transport and Storage](images/banner_machines_transport_fluid.png)
+
+|         [[Pipe]]                |         [[Tank]]                |         [[Pump]]                |
+| ------------------------------- | ------------------------------- | ------------------------------- |
+| ![Mixer](images/fluid_pipe.png) | ![Mixer](images/fluid_tank.png) | ![Mixer](images/fluid_pump.png) |
+
 <a name="redstone"></a>
 ![Machines: Redstone](images/banner_machines_redstone.png)
 
