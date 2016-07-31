@@ -6,4 +6,5 @@ Note that for large stacks, this will get the machinery stuck as the tank will n
 
 Items without matching recipe will pass through without any action.
 
-History: Before `1.9.4-1.1.0-beta2` The sprayer could only be fed with dyes by right-clicking it with them, and it only colored wool. Recipes and actual fluid usage were introduced with issue [#156](https://github.com/Team-IO/taam/issues/156).
+## History
+Before `1.9.4-1.1.0-beta2` The sprayer could only be fed with dyes by right-clicking it with them, and it only colored wool. Recipes and actual fluid usage were introduced with issue [#156](https://github.com/Team-IO/taam/issues/156).
