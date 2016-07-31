@@ -1,9 +1,9 @@
-The sprayer allows items to be sprayed with fluids. It can hold up to four different fluids, but one always has to be water. The water is required to clean the nozzles between switching of fluids.
+The sprayer allows items to be sprayed with fluids as they pass over a conveyor.
 
-**Dev Note:** The sprayer currently can only be fed with dyes by right-clicking it with them, and it only colors wool at the moment. An improvement is planned for the next release, see issue [#156](https://github.com/Team-IO/taam/issues/156).
+When an item stack passes by and a matching recipe is found, the stack will be blocked until enough fluid is available in the internal tank. Separate lanes on the conveyor are regarded separately.
 
-Following is a description of how it will function:
+Note that for large stacks, this will get the machinery stuck as the tank will not be able to hold enough fluid. To prevent that permanently you can change the capacity of the internal tank in the config, but the idea is that you work around that and ensure only so many items pass by at once.
 
-The fluid to use can be set in the configuration panel, or made dependent on the redstone signal strength. Possible modes are fixed fluid, round-robin (optional with block size), random and best-fit (recipe based).
+Items without matching recipe will pass through without any action.
 
-Round-robin with a block size will use the same fluid for x items, then switch. All modes will ignore an item if it cannot be sprayed with the current fluid. Round robin will count them regardless, switching fluid even if it was never used. Only best-fit will try and switch to a fluid where a recipe is available.
+History: Before `1.9.4-1.1.0-beta2` The sprayer could only be fed with dyes by right-clicking it with them, and it only colored wool. Recipes and actual fluid usage were introduced with issue [#156](https://github.com/Team-IO/taam/issues/156).
